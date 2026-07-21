@@ -1,0 +1,6 @@
+@echo off
+rem Regenerates Kuldeep_Mahajan_Resume.pdf from the HTML source.
+rem Close the PDF in any viewer before running, or the file will be locked.
+"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="C:\Users\KSM\Documents\Resume-Kuldeep\Kuldeep_Mahajan_Resume.pdf" "file:///C:/Users/KSM/Documents/Resume-Kuldeep/Kuldeep_Mahajan_Resume.html"
+echo Done. PDF written to Kuldeep_Mahajan_Resume.pdf
+pause

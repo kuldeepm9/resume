@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kuldeep S. Mahajan — Resume</title>
+<style>
+  :root {
+    --ink: #1f2937;
+    --muted: #556070;
+    --accent: #0b4f6c;
+    --accent2: #0e7c7b;
+    --line: #d7dde4;
+    --chipbg: #eef4f7;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 9.6pt;
+    line-height: 1.38;
+    color: var(--ink);
+  }
+  @page { size: Letter; margin: 0.5in 0.55in; }
+
+  /* ---------- Header ---------- */
+  .header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 8pt; margin-bottom: 10pt;
+  }
+  .name { font-size: 21pt; font-weight: 700; letter-spacing: 0.5pt; color: var(--accent); line-height: 1.1; }
+  .tagline { font-size: 10.5pt; color: var(--accent2); font-weight: 600; margin-top: 3pt; }
+  .contact { text-align: right; font-size: 9.3pt; color: var(--muted); line-height: 1.55; }
+  .contact b { color: var(--ink); }
+
+  /* ---------- Sections ---------- */
+  h2 {
+    font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.4pt;
+    color: var(--accent); border-bottom: 1px solid var(--line);
+    padding-bottom: 2pt; margin: 11pt 0 6pt 0;
+  }
+  .summary { color: var(--ink); }
+  .summary ul { margin: 4pt 0 0 14pt; }
+  .summary li { margin-bottom: 2pt; }
+
+  /* ---------- Skills ---------- */
+  table.skills { width: 100%; border-collapse: collapse; }
+  table.skills td { padding: 1.5pt 0; vertical-align: top; }
+  td.cat { width: 118pt; font-weight: 700; color: var(--accent2); white-space: nowrap; padding-right: 8pt; }
+
+  /* ---------- Experience ---------- */
+  .job { break-inside: avoid; margin-bottom: 9pt; }
+  .jobhead { display: flex; justify-content: space-between; align-items: baseline; }
+  .role { font-size: 10.3pt; font-weight: 700; color: var(--ink); }
+  .dates { font-size: 9pt; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .org { font-size: 9.4pt; color: var(--accent2); font-weight: 600; margin: 1pt 0 3pt 0; }
+  .job ul { margin: 0 0 3pt 14pt; }
+  .job li { margin-bottom: 1.5pt; }
+  .stack {
+    font-size: 8.7pt; color: var(--muted);
+    background: var(--chipbg); border-left: 3px solid var(--accent2);
+    padding: 2.5pt 6pt; border-radius: 2px; margin-top: 3pt;
+  }
+  .stack b { color: var(--accent); }
+
+  /* ---------- Education ---------- */
+  .edu { display: flex; justify-content: space-between; margin-bottom: 3pt; }
+  .edu b { color: var(--ink); }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <div>
+      <div class="name">KULDEEP S. MAHAJAN</div>
+      <div class="tagline">Software Architect &amp; Lead Developer — Java · Spring · Cloud · Messaging</div>
+    </div>
+    <div class="contact">
+      <b>(704) 236-7780</b><br>
+      mahajankuldeep@hotmail.com
+    </div>
+  </div>
+
+  <h2>Professional Summary</h2>
+  <div class="summary">
+    Software Architect and Lead Developer with <b>14+ years</b> designing and delivering low-latency, high-throughput
+    systems for leading financial institutions — Wells Fargo, Bank of America, Wellington Management, and MSCI.
+    Deep expertise in Java 17 / Spring Boot 3 microservices, event streaming with Kafka, polyglot persistence
+    (Oracle, MongoDB, Redis), AWS, and modern front ends (React, Angular). Proven record leading teams of 5+
+    engineers, owning architecture end to end, and tuning JVM performance in production.
+    <ul>
+      <li>Built a high-performance <b>GraphQL Data Viewer</b> aggregating Oracle, MongoDB, and Redis for real-time multi-source queries.</li>
+      <li>Migrated <b>millions of records from Oracle to MongoDB in minutes</b> using a Spring Batch framework with CQEngine off-heap processing.</li>
+      <li>Designed a custom <b>distributed transaction strategy</b> (Atomikos + compensating transactions) for MongoDB where XA support was partial.</li>
+      <li>Secured REST services with <b>OAuth2, JWT, PKCE</b>, and machine-to-machine auth via <b>X.509 certificates and mutual TLS</b>.</li>
+      <li>Expert in performance engineering — heap profiling and runtime JVM analysis with VisualVM, Eclipse MAT, and Dynatrace.</li>
+    </ul>
+  </div>
+
+  <h2>Core Skills</h2>
+  <table class="skills">
+    <tr><td class="cat">Languages</td><td>Java 17, JavaScript (ES6+), SQL, Python, Shell Scripting</td></tr>
+    <tr><td class="cat">Backend &amp; Frameworks</td><td>Spring Boot 3, Spring WebFlux, Spring Batch, Spring Cloud, Spring Security, Hibernate, Akka, gRPC, GraphQL, Vert.x, Quarkus</td></tr>
+    <tr><td class="cat">Messaging &amp; Streaming</td><td>Apache Kafka, JMS, Solace, IBM WebSphere MQ, RabbitMQ, WebSocket, Apache Spark</td></tr>
+    <tr><td class="cat">Databases &amp; Caching</td><td>Oracle (PL/SQL), MongoDB 6, Redis, CQEngine, Elasticsearch, EhCache, Oracle Coherence, MySQL</td></tr>
+    <tr><td class="cat">Frontend</td><td>ReactJS, Redux, Angular 2+, React Native, ElectronJS, OpenFin, NodeJS, HTML5, CSS/SaSS, Bootstrap, Webpack</td></tr>
+    <tr><td class="cat">Cloud &amp; DevOps</td><td>AWS (S3, EMR, Glue, EKS, Aurora, Athena, Batch, IAM, CloudFormation), Docker, Kubernetes, Jenkins, Harness, UCD, Git, Maven</td></tr>
+    <tr><td class="cat">Security</td><td>OAuth2, JWT, PKCE, Ping Federate / PingAccess, SSO, X.509 / TLS, Spring Security</td></tr>
+    <tr><td class="cat">Observability &amp; Perf.</td><td>Dynatrace, VisualVM, Eclipse MAT, Prometheus, ELK (Elasticsearch, Logstash, Kibana), Sleuth / Zipkin</td></tr>
+  </table>
+
+  <h2>Professional Experience</h2>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Associate Principal / Lead Developer</span>
+      <span class="dates">Apr 2024 – Present</span>
+    </div>
+    <div class="org">Synechron Inc. — Client: Wells Fargo (Hybrid) · Project: CMR — Customer Management &amp; Reporting</div>
+    <ul>
+      <li>Drive strategic planning of large-scale initiatives; lead design, development, testing, and deployment; serve as point of escalation for the team.</li>
+      <li>Developed a high-performance Data Viewer with GraphQL and Spring Boot aggregating Oracle, MongoDB, and Redis, significantly improving multi-source query performance.</li>
+      <li>Built a MongoDB change-management utility on the Liquibase MongoDB connector for versioned schema control.</li>
+      <li>Designed a highly customizable Bulk Upload Utility driven by reference data for flexible, efficient data processing.</li>
+      <li>Led migration of authentication from Aegis to PING (with/without PKCE flow), strengthening security and performance.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 17 · Spring Boot 3 · GraphQL · Oracle · MongoDB 6 · Redis · Liquibase · Ping Federate / OAuth2 / PKCE · Kafka</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Application Architect / Lead Developer</span>
+      <span class="dates">Jun 2022 – Apr 2024</span>
+    </div>
+    <div class="org">Strategic Staffing Solutions — Client: Wells Fargo (Hybrid) · Project: CMR — Customer Management &amp; Reporting</div>
+    <ul>
+      <li>Created a Spring Batch data-migration utility from scratch, moving millions of records from Oracle to MongoDB within minutes.</li>
+      <li>Developed a fault-tolerant centralized MongoDB auditing framework built on MongoDB change streams.</li>
+      <li>Built a Retry Engine ensuring eventual consistency for distributed transactions across FX systems.</li>
+      <li>Developed a client library for FX applications to stream trade event deltas, retrieve snapshots, and query MongoDB or Redis over gRPC.</li>
+      <li>Led weekly project meetings; owned task assignment, performance tuning, DB schema design, code reviews, and mentoring.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 17 · Spring Boot · Spring Batch · MongoDB Change Streams · Redis · gRPC · Atomikos · CQEngine · Kafka</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Solutions Architect / Lead Developer</span>
+      <span class="dates">Dec 2021 – Jun 2022</span>
+    </div>
+    <div class="org">Mitchell Martin Inc. — Client: Wellington Management (Remote) · Project: ARIA &amp; Flashback</div>
+    <ul>
+      <li>Migrated an on-premises legacy monolithic Java EE application to AWS microservices (Spring Boot, Docker, Kubernetes, Kafka, Spark, Spring Batch).</li>
+      <li>Configured Spark Streaming to process real-time Kafka data and persist streams to HDFS; built Spark RDD transformations over AWS S3 data.</li>
+      <li>Designed a Job Flow UI in ReactJS with Redux, React Flow, and WebSocket; automated month-end backfills with IBM Workload Scheduler.</li>
+      <li>Created an enterprise Python project for daily report generation and Parquet processing; provisioned AWS infrastructure (VPC, EC2, S3, EMR, ASG, Redshift, RDS) via CloudFormation.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 8 · Spring Boot · Kafka · Apache Spark · AWS (EMR, Glue, S3, EKS, Aurora, Athena, Batch) · Docker · Kubernetes · ReactJS · Python · CloudFormation</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Solutions Architect / Lead Developer</span>
+      <span class="dates">Jan 2020 – Dec 2021</span>
+    </div>
+    <div class="org">Mitchell Martin Inc. — Client: Bank of America · Project: CCVT — Contact Center Voice Technology</div>
+    <ul>
+      <li>Represented Technology Strategy &amp; Architecture initiatives; presented architecture strategy to senior leadership and third-party business leaders.</li>
+      <li>Migrated legacy applications to microservices using Spring Boot, Spring WebFlux, Spring Cloud, Kafka, and Spring Security.</li>
+      <li>Created a JavaScript library abstracting Genesys Web Services 8.5.2 for consuming applications; built a POC accessing GWS from Salesforce Lightning.</li>
+      <li>Drove buy-vs-build decisions; designed Contact Center flows for Request for Payments (RFP) and Bill.com; defined a UI component registry with lazy-loading strategies.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 8 · Spring Boot · Spring WebFlux · Spring Cloud · Kafka · Spring Security · Genesys GWS · Salesforce Lightning · JavaScript</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Assistant Manager – Technology</span>
+      <span class="dates">Aug 2018 – Jan 2020</span>
+    </div>
+    <div class="org">Synechron (Pune / Charlotte) — Client: Wells Fargo · Project: FXDesktop</div>
+    <ul>
+      <li>Built an OpenFin/Electron-based FX trading desktop in ReactJS with WebSocket-driven real-time dashboards.</li>
+      <li>Used Akka actor architecture extensively for scalable, low-friction multithreading; built microservices with Spring Boot, Spring Cloud, and Kafka.</li>
+      <li>Created multiple React projects from scratch (Webpack, CSS Modules, npm); delivered reusable components in ReactJS and Angular 2+; supported plugin developers onboarding new plugins.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 8 · Akka · Spring Boot · Spring Cloud · Kafka · ReactJS · OpenFin / Electron · WebSocket · SlickGrid</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Lead Developer</span>
+      <span class="dates">Dec 2017 – Aug 2018</span>
+    </div>
+    <div class="org">Synechron (Bangalore / Pune) — Client: MSCI · Project: ESG</div>
+    <ul>
+      <li>Owned architecture, detailed design, coding, and functional specs; built services with Spring Boot and Spring Cloud for ease of deployment and scaling.</li>
+      <li>Developed the UI in Angular 2 with WebSocket-driven real-time dashboards; set up a Hadoop distributed environment to benchmark web-crawling performance.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java 8 · Spring Boot · Spring Cloud · Angular 2 · WebSocket · Bootstrap · Hadoop</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Lead Developer</span>
+      <span class="dates">May 2017 – Nov 2017</span>
+    </div>
+    <div class="org">Synechron (Hyderabad / Pune) — Client: Wells Fargo · Project: CCER — Commercial Cards Expense Reporting</div>
+    <ul>
+      <li>Led UI–MVC–OSB integration; created new REST endpoints for the UI and consumed OSB-published services; drove web-services versioning and core refactoring.</li>
+      <li>Hardened the application against 5+ web vulnerabilities (CSRF, XSS); implemented authentication/authorization filters with Spring Security.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Java · Spring MVC · Spring Security · Oracle Service Bus · REST · jQuery</div>
+  </div>
+
+  <div class="job">
+    <div class="jobhead">
+      <span class="role">Developer → Senior Developer → Lead Developer</span>
+      <span class="dates">Apr 2012 – Apr 2017</span>
+    </div>
+    <div class="org">Synechron (Pune) — Client: Wells Fargo · Projects: VFX, CT-VFX Integration, Trade Order Management (POC)</div>
+    <ul>
+      <li>Developed web-service operations with EhCache server-side caching; designed complex Oracle PL/SQL objects (tables, stored procedures, indexes, triggers).</li>
+      <li>Integrated the OFAC scanning engine; built Mule web-service endpoints and XSLT transformation layers for SVT/FXAIP integration.</li>
+      <li>Designed and optimized 10+ complex BIRT compliance reports; provided production support across releases.</li>
+      <li>On CT-VFX, delivered 7 of 11 use cases including XML mapping, DB design, and cache stability fixes; built the TOM POC fetching market data via REST.</li>
+    </ul>
+    <div class="stack"><b>Tech Stack:</b> Core Java · SOAP / REST · Oracle PL/SQL · Mule ESB · EhCache · BIRT · XSLT · WebLogic · IBM MQ</div>
+  </div>
+
+  <h2>Education</h2>
+  <div class="edu"><span><b>Master of Computer Applications (MCA)</b> — Pune University</span><span class="dates">2009 – 2012</span></div>
+  <div class="edu"><span><b>Bachelor of Computer Applications (BCA)</b> — SRTMUN University</span><span class="dates">2006 – 2009</span></div>
+
+</body>
+</html>
