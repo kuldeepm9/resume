@@ -1,6 +1,21 @@
 @echo off
-rem Regenerates Kuldeep_Mahajan_Resume.pdf from the HTML source.
+setlocal
+rem Regenerates Kuldeep_Mahajan_Resume.pdf from the HTML in THIS folder.
+rem Paths auto-resolve to wherever this script lives, so moving the folder is fine.
 rem Close the PDF in any viewer before running, or the file will be locked.
-"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="C:\Users\KSM\Documents\Resume-Kuldeep\Kuldeep_Mahajan_Resume.pdf" "file:///C:/Users/KSM/Documents/Resume-Kuldeep/Kuldeep_Mahajan_Resume.html"
-echo Done. PDF written to Kuldeep_Mahajan_Resume.pdf
+set "DIR=%~dp0"
+set "URLDIR=%DIR:\=/%"
+
+rem Find Edge - location varies by machine (64-bit vs 32-bit install path)
+set "EDGE=C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+if not exist "%EDGE%" set "EDGE=C:\Program Files\Microsoft\Edge\Application\msedge.exe"
+if not exist "%EDGE%" set "EDGE=%LocalAppData%\Microsoft\Edge\Application\msedge.exe"
+if not exist "%EDGE%" (
+  echo FAILED - Microsoft Edge not found on this machine.
+  pause
+  exit /b 1
+)
+
+"%EDGE%" --headless --disable-gpu --no-pdf-header-footer --print-to-pdf="%DIR%Kuldeep_Mahajan_Resume.pdf" "file:///%URLDIR%Kuldeep_Mahajan_Resume.html"
+if exist "%DIR%Kuldeep_Mahajan_Resume.pdf" (echo Done. PDF written to %DIR%Kuldeep_Mahajan_Resume.pdf) else (echo FAILED - PDF was not created. Is the PDF open in a viewer?)
 pause
